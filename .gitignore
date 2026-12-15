@@ -1,0 +1,23 @@
+# STM32 / ARM GCC build outputs
+stm32/build/
+build/
+*.o
+*.d
+*.su
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Rust / Cargo (eGUI telemetry monitor)
+target/
+**/*.rs.bk
+
+# Editor / IDE / OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
