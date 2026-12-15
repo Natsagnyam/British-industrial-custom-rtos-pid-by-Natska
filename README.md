@@ -230,16 +230,3 @@ British-industrial-custom-rtos-pid-by-Natska/
         ├── runtime_detector.c         # Static invariant checker & ring buffer
         └── cli_500ms.c                # Zero-allocation ASCII formatter & task callbacks
 ```
-
----
-
-## 7. Git Commit & Push Workflow
-
-To commit and push updates to `British-industrial-custom-rtos-pid-by-Natska`:
-
-```bash
-git checkout -B British-industrial-custom-rtos-pid-by-Natska
-git add README.md stm32/
-git commit -m "Add README with custom RTOS, s-domain PID theory, and CLI build/flash instructions"
-git push -u origin British-industrial-custom-rtos-pid-by-Natska
-```
