@@ -1,3 +1,5 @@
+## Mission: To safeguard UK engineering projects against impractical academic RTOS and PID approaches. 
+
 # British-industrial-custom-rtos-pid-by-Natska in C with runtime faults detectors in stm32
 /stm32/ find the custom-rtos-pid code in C
 ![PID_stm32_in_C](/jpeg/PID_stm32_in_C.png)
